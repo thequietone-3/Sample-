@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Everything I learned at 2 am today </title>
+        <meta name = "description" content = "Everything I learned on day 1">
+        <meta name = "keywords" content = "html, learning, tutorial">
+        <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
+        <meta charset = "UTF-8">
+        <meta http-equiv = "refresh" content = "100">
+    </head>
+     <body>
+        <h2> How to make basic headings and texts - but I already knew that :[</h2>
+        <p> I learned how to make this ominous line </p>
+        <hr>
+        
+        <p> I can create a <span><a href = "https://www.youtube.com/watch?v=HD13eq_Pmp8" target = _self title = "This is how I learned">link</a></span></p>
+        <p> I can also take you to my <span><a href = "mailto:ninjagopro122020@gmail.com" target = _self > email </a></span></p>
+        <p> Actually, apparently I cannot. :] </p>
+
+        <hr> 
+
+        <p> I learned images of course.... try hovering over it</p>
+        <img src = "/cutelion.jpg" height = "300" title = "I could turn this into a link if I wanted to">
+
+        <p> Mz Szoke's Bio Lesson: </p>
+        <audio controls autoplay muted loop>
+            <source src = "lesson.m4a"> 
+            Error
+        </audio>
+        <br>
+
+        <video controls autoplay muted loop height = "300"> 
+            <source src = "Royalty.mp4">
+            Error
+        </video>
+        <p>I can make text <b>bold</b>, or <i>italic</i>, or <big>big</big>, <small>small</small>, <sub>a subscript</sub><sup>a superscript</sup>, <ins> underlined</ins>, <del> crossed out</del>, or even <mark>highlighted</mark></p>
+        <div style = "background-color: black; color: white;">
+            <p>I can make....</p>
+            <ul>
+                <li>lists</li>
+                    <ul>
+                        <li>this</li>
+                        <li>is</li>
+                        <li>unordered</li>
+                    </ul>
+                <li>ordered lists</li>
+                    <ol type = "a">
+                        <li>like</li>
+                        <li>soli>
+                    </ol>
+                <dl>
+                    <dt>Description list</dt>
+                    <dd> It has a description for each term like so</dd>
+                </dl>
+            </ul>
+        </div>
+        <hr>
+
+        <p> I can also make a table </p>
+        <table width = "450" bgcolor = "black">
+            <tr bgcolor = "white">
+                <th width = "150">title1</th>
+                <th>title2</th>
+                <th>title3</th>
+            </tr>
+            <tr align = "center" bgcolor = "#c9eded">
+                <td>data1</td>
+                <td>data2</td>
+                <td>data3</td>
+            </tr>
+            <tr = bgcolor = "grey">
+                <td>row31</td>
+                <td align = "center">row32</td>
+                <td>row33</td>
+            </tr>
+            
+        </table>
+        <br>
+        <hr>
+        <a href = "https://www.coolmathgames.com/">
+            <button style = "background-color:gray;color:black;border-radius: 5px;">
+                Click Me to go to website
+            </button>
+        </a>
+
+        <p id = "test">When you click the button this should change</p>
+        
+        <button onclick = "dosmt()">Click to change the text</button>
+        <p></p>
+        <script>
+            function dosmt (){
+                document.getElementById ("test").innerHTML="it changed hehe";
+            }
+        </script>
+
+        <iframe src = "https://www.coolmathgames.com/" width = "1000" height = "500" style = "border:5">
+        
+        <hr>
+        
+
+    </body>
+    
+</html>
